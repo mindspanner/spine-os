@@ -1,0 +1,5 @@
+# OFF-LIMITS: folders that hold client records.
+# Your AI never opens, lists, searches or copies from these folders.
+# One full folder location per line. Lines starting with # are notes.
+# You can add a folder by asking your AI, or by typing it here yourself.
+# Removing a folder from this list: do it yourself, by hand (your AI is not allowed to).
