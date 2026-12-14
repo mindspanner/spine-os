@@ -88,8 +88,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "ef33398672c01f8bdf3615c6ddb71e1be84108d317402e56a9ce6dd2c4219490",
-      "bytes": 4749
+      "sha256": "97127bf85ea3ba05fb704ad87277ce2cc208d475cef9274e07c2508cac73bed6",
+      "bytes": 4997
     },
     {
       "path": "SECURITY.md",
@@ -695,6 +695,111 @@
       "path": "kit/wizard/update-test.mjs",
       "sha256": "1d9afc0199f537f66b52bdaa069ce64ea094f0954c951acb1d86b647b9f422a7",
       "bytes": 3212
+    },
+    {
+      "path": "practice-governance/LICENSE-NOTE.md",
+      "sha256": "c266ba5d7b1f3226493cc7d098b067059637eb84ebfb837553676d50c87ee256",
+      "bytes": 426
+    },
+    {
+      "path": "practice-governance/PASTE.md",
+      "sha256": "bf5ee8eb32ceb888c3f15e18618ae778482dfbe4379370669224b63068646d3f",
+      "bytes": 1082
+    },
+    {
+      "path": "practice-governance/README.md",
+      "sha256": "430246541a90aad5e3af675ffc62cd5f72309ef539ef31a56c6fc01164ead78f",
+      "bytes": 1455
+    },
+    {
+      "path": "practice-governance/SETUP-FOR-AI.md",
+      "sha256": "461710c7558279ae7bd4dffa569288f0dfc14d2abc454d4dfa5f74e39ea1a3fc",
+      "bytes": 15554
+    },
+    {
+      "path": "practice-governance/kit/AHPRA-AND-LIABILITY-CHECKS.md",
+      "sha256": "f96369a14bdf4174387df3772fc722f1b2e98d12404d3e57471ccb3093997546",
+      "bytes": 3882
+    },
+    {
+      "path": "practice-governance/kit/CHARTER.md",
+      "sha256": "5deb54f07fe21ef0cc02c941a5b8577208fd4e0125cf9f802fd2b3dbd0341692",
+      "bytes": 5211
+    },
+    {
+      "path": "practice-governance/kit/CLINICAL-DATA-RULES.md",
+      "sha256": "56c8637723f110676f353c1497ff1fbf455fb76a532f082911f60167e3adca82",
+      "bytes": 3509
+    },
+    {
+      "path": "practice-governance/kit/CUSTOM-INSTRUCTIONS.txt",
+      "sha256": "3cb89b436f7c37a3a28476200b5ba3fc8faa1c4bf6c0d99d59a05edf18f1c29c",
+      "bytes": 1329
+    },
+    {
+      "path": "practice-governance/kit/ENFORCEMENT.md",
+      "sha256": "8cffdf57031e0e1c164beef996c1be9663f9548f57111d581602155d3979b2e6",
+      "bytes": 872
+    },
+    {
+      "path": "practice-governance/kit/HOW-TO-WORK-WITH-YOUR-AGENT.md",
+      "sha256": "e3b85a2ce748be2c1e79e896e25fb55938a66c5fd0b41a9304f491637c601614",
+      "bytes": 2196
+    },
+    {
+      "path": "practice-governance/kit/INSTALL-RECORD.md",
+      "sha256": "d72cf5f4b1a2fb59597462dd8c1b0d821cf813ea36879c8f92d7ad7bf6f1c562",
+      "bytes": 332
+    },
+    {
+      "path": "practice-governance/kit/LESSONS-LOG.md",
+      "sha256": "cf097cdbe8f63bd7a6677389a59754f2a94027220c5c581620e588b21754b2a4",
+      "bytes": 256
+    },
+    {
+      "path": "practice-governance/kit/OFF-LIMITS.txt",
+      "sha256": "705510f00173c53d5b7936c6e0018c14af702a2bd09bc52a6eb675304f6b2ab1",
+      "bytes": 349
+    },
+    {
+      "path": "practice-governance/kit/OVERRIDES-LOG.md",
+      "sha256": "5b696871d7f94599a736b34c305b19b9faaf24c351bad1e694f0e989a572872b",
+      "bytes": 340
+    },
+    {
+      "path": "practice-governance/kit/SECURITY-BASICS.md",
+      "sha256": "b986cf79b375057226207f97d001d7d055b0f9c9404367f5500c9a3f38b74005",
+      "bytes": 1823
+    },
+    {
+      "path": "practice-governance/kit/UNINSTALL.md",
+      "sha256": "db7bba5345d383b1f009454babf9f87bdfba744f746cbb01d0d3ce7de47703c6",
+      "bytes": 1123
+    },
+    {
+      "path": "practice-governance/kit/guards/claude-code-settings.json",
+      "sha256": "7ac7254ab911e217b6b832a5b340ec81a7637ad1c8386f3a01ba87903a1f19ce",
+      "bytes": 1069
+    },
+    {
+      "path": "practice-governance/kit/guards/guard.ps1",
+      "sha256": "5c14be7ec35c521ee307b4a37b388cb229aaae84e8f348152721d0e78970256d",
+      "bytes": 3454
+    },
+    {
+      "path": "practice-governance/kit/guards/guard.sh",
+      "sha256": "90128a2dda8dcfdb194a514d69d5eaf74a3b6bdf0238a576b48d39fec8b90c9d",
+      "bytes": 3711
+    },
+    {
+      "path": "practice-governance/tests/guard-test.ps1",
+      "sha256": "1559a2bbda944c80db9e08b9038123833d3d677085b6bdc2533702728b63773e",
+      "bytes": 3487
+    },
+    {
+      "path": "practice-governance/tests/guard-test.sh",
+      "sha256": "f16191fe946d731bb773a677bd1defd15d3c6ae3016f44c45c31c6f897e46dc7",
+      "bytes": 4150
     },
     {
       "path": "scripts/judge-fresh-install.sh",
